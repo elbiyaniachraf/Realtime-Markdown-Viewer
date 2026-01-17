@@ -8,6 +8,7 @@
     "browserify": "./node_modules/browserify/bin/cmd.js -r ./converter/markdown.js:markdown > public/bundle.js",
     "nodemon": "./node_modules/nodemon/bin/nodemon.js",
     "dev": "npm run watchify & npm run nodemon",
+    "start": "node server.js",
     "test": "./node_modules/mocha/bin/mocha converter/tests/markdown-test.js"
   },
   "repository": {
@@ -28,7 +29,8 @@
   "dependencies": {
     "browserify": "^10.2.6",
     "express": "^4.13.1",
-    "jade": "^1.11.0"
+    "jade": "^1.11.0",
+    "open": "^11.0.0"
   },
   "devDependencies": {
     "chai": "^3.0.0",
